@@ -1,0 +1,64 @@
+.fa-html5{
+  color: $html-color;
+}
+.fa-css3-alt{
+  color: $css-color;
+}
+.fa-js{
+ color: $js-color;
+}
+.fa-react{
+ color: $react-color;
+}
+.fa-php{
+ color: $php-color;
+}
+.fa-database{
+color: $mysql-color;
+}
+.fa-git-alt{
+  color: $git-color;
+}
+.fa-github{
+color: $github-color;
+}
+.fa-bootstrap{
+ color: $bootstrap-color;
+}
+.fa-wordpress{
+  color: $wordpress-color;
+}
+.fa-figma{
+  color: $figma-color;
+}
+.fa-node-js{
+    color: $typescript-color;
+}
+.fa-node{
+    color: $node-color;
+}
+i.fa-bars-staggered{
+  font-size: 19px;
+  cursor: pointer;
+  position: relative;
+  line-height: 70px;
+  display: none;
+}
+.fa-xmark{
+  position: absolute;
+  top: 20px;
+  display: none ;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 11;
+}
+
+
+// button active by default
+a.active-link{
+ color: #53b7ed !important;
+}
+.active-button{
+  background-color: $primary-color !important;
+}
