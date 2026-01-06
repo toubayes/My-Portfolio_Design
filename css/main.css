@@ -3,7 +3,7 @@
   top: 10px;
   left: 2%;
   right: 2%;
-  width: 94%;
+  width: 96%;
   background-color: #ffffff;
   padding: 0;
   z-index: 1000;
@@ -14,6 +14,11 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+@media (max-width: 630px) {
+  .header .header {
+    width: 100%;
+  }
 }
 .header .logo {
   font-size: 1.5rem;
@@ -38,7 +43,7 @@
   .header i.fa-bars-staggered {
     display: block;
     position: absolute;
-    top: 20px;
+    top: 8px;
     right: 20px;
     z-index: 11;
     font-size: 24px;
@@ -555,7 +560,7 @@ a:hover {
 }
 
 .portfolio-item {
-  background-color: #e6efff;
+  background-color: rgb(229.5, 238.9, 255);
   border: 1px solid #7f7c7c;
   padding: 20px;
   border-radius: 10px;
